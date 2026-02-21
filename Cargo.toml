@@ -1,0 +1,10 @@
+[package]
+name = "grep"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.54", features = ["derive"] }
+pnet = "0.35.0"
+serde = {version = "1.0.228", features = ["derive"]}
+serde_json ={ version = "1.0.149"}
